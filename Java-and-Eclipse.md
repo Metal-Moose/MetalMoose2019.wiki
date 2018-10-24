@@ -1,0 +1,5 @@
+We use object-oriented Java to program our robot using Eclipse as our IDE. Here are some useful links to get you started.
+
+* [Basic Java Skill](https://www.cs.drexel.edu/~spiros/teaching/CS575/slides/java.pdf)
+* [Object Oriented Programming](https://www.oracle.com/technetwork/java/oo-140949.html)
+* [Eclipse Download](https://www.eclipse.org/downloads/)
