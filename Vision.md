@@ -13,3 +13,4 @@
 * [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
 * [Deep Vision for Jetson Github](https://github.com/dusty-nv/jetson-inference/blob/master/README.md)
 * [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
+* [Training a CascadeClassifier](https://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
