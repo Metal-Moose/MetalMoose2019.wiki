@@ -12,3 +12,4 @@
 * [NetworkTables Documentation](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/networktables/NetworkTable.html)
 * [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
 * [Deep Vision for Jetson Github](https://github.com/dusty-nv/jetson-inference/blob/master/README.md)
+* [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
