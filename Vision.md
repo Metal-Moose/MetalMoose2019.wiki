@@ -7,3 +7,5 @@
 * [Cascade Classifiers](https://docs.opencv.org/3.4/dc/d88/tutorial_traincascade.html) - information on the classifiers for object identification... **this has not been figured out yet**
 * [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
 * [More NetworkTables info](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/networktables/)
+* [WPI Page for Offboard Vision Processing](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/687863-off-board-vision-processing-in-java)
+* [Team 900's Robot Code](https://github.com/FRC900/2018RobotCode) - They used the Jetson
