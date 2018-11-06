@@ -1,3 +1,5 @@
+Vision is on a separate wiki page.
+
 # Encoders
 An encoder is a sensor used to measure revolutions of a motor. This is used to have motors move for certain distances. Here are some links to setting up this sensor. The sensor is then processed using PID for accurate movements.
 
@@ -9,3 +11,4 @@ A gyro sensor is used to calculate the rotation of the sensor. This is used to t
 
 * [Kauai AHRS Class](https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html)
 * [navX](https://www.kauailabs.com/navx-mxp/)
+
