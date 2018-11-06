@@ -1,18 +1,22 @@
 # Welcome to the Metal Moose Vision Wiki Page!
 Last year, our lack of a reliable 2-cube autonomous led to our defeat in the finals of the Darwin Division (which definitely has not made T. Larry bitter). This year, we want to make sure that our autonomous is as capable as possible, so we are going to try to incorporate machine learning vision systems that will allow us to accurately find and navigate the field, and accomplish tasks in both autonomous and teleop, assuring that our drive team will have access to the best technology possible to take advantage of their skills and cover for their weaknesses.
 
-### This is where we store vision reading/links
+## OpenCV
 * [OpenCV](https://opencv.org/) - the program used for computer vision
 * [OpenCV Java Tutorial](https://opencv-java-tutorials.readthedocs.io/en/latest/index.html) - good guide for installation of OpenCV
 * [WPI Vision Resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision) - implementation of OpenCV within WPI Library
-* [NetworkTables](https://wpilib.screenstepslive.com/s/currentCS/m/75361/l/843361-what-is-networktables) - the WPI introduction to NetworkTables
 * [Cascade Classifiers](https://docs.opencv.org/3.4/dc/d88/tutorial_traincascade.html) - information on the classifiers for object identification... **this has not been figured out yet**
-* [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
+* [Training a CascadeClassifier](https://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
+
+## NetworkTables
+* [NetworkTables](https://wpilib.screenstepslive.com/s/currentCS/m/75361/l/843361-what-is-networktables) - the WPI introduction to NetworkTables
+* [NetworkTables Documentation](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/networktables/NetworkTable.html)
 * [More NetworkTables info](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/networktables/)
+
+
+* [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
 * [WPI Page for Offboard Vision Processing](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/687863-off-board-vision-processing-in-java)
 * [Team 900's Robot Code](https://github.com/FRC900/2018RobotCode) - They used Jetson
-* [NetworkTables Documentation](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/networktables/NetworkTable.html)
 * [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
 * [Deep Vision for Jetson Github](https://github.com/dusty-nv/jetson-inference/blob/master/README.md)
 * [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
-* [Training a CascadeClassifier](https://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
