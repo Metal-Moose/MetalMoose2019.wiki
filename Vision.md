@@ -1,5 +1,7 @@
 # Welcome to the Metal Moose Vision Wiki Page!
 ### This is where we store vision reading/links
+Last year, our lack of a reliable 2-cube autonomous led to our defeat in the finals of the Darwin Division (which definitely has not made T. Larry bitter). This year, we want to make sure that our autonomous is as capable as possible, so we are going to try to incorporate machine learning vision systems that will allow us to accurately find and navigate the field, and accomplish tasks in both autonomous and teleop, assuring that our drive team will have access to the best technology possible to take advantage of their skills and cover for their weaknesses.
+
 * [OpenCV](https://opencv.org/) - the program used for computer vision
 * [OpenCV Java Tutorial](https://opencv-java-tutorials.readthedocs.io/en/latest/index.html) - good guide for installation of OpenCV
 * [WPI Vision Resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision) - implementation of OpenCV within WPI Library
