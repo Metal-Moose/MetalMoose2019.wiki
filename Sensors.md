@@ -1,4 +1,4 @@
-Vision is on a separate wiki page.
+Vision is on a [separate wiki page.](https://github.com/Metal-Moose/MetalMoose2019/wiki/Vision)
 
 # Encoders
 An encoder is a sensor used to measure revolutions of a motor. This is used to have motors move for certain distances. Here are some links to setting up this sensor. The sensor is then processed using PID for accurate movements.
