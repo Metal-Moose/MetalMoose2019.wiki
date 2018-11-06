@@ -11,3 +11,8 @@ Are we even using swerve this year? If so here are some links to get started. Th
 | Less steering static friction | Cost |
 | Many drive modes | Complex math and engineering |
 | Can be modular | Driving straight (Does game require this...?) |
+
+## What Swerve Module Are We Using?
+Building it ourselves? Refer to 1640 documentation for more information
+[VEX kit](https://www.vexrobotics.com/276-0506.html)
+[Andy Mark](https://www.andymark.com/product-p/am-3009.htm)
