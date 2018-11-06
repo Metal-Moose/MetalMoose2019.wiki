@@ -13,10 +13,16 @@ Last year, our lack of a reliable 2-cube autonomous led to our defeat in the fin
 * [NetworkTables Documentation](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/networktables/NetworkTable.html)
 * [More NetworkTables info](http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/networktables/)
 
-
-* [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
-* [WPI Page for Offboard Vision Processing](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/687863-off-board-vision-processing-in-java)
+## Github Examples or Sources
 * [Team 900's Robot Code](https://github.com/FRC900/2018RobotCode) - They used Jetson
-* [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
 * [Deep Vision for Jetson Github](https://github.com/dusty-nv/jetson-inference/blob/master/README.md)
+
+## Jetson Posts
+* [WPI Page for Offboard Vision Processing](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/687863-off-board-vision-processing-in-java)
+* [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
+
+## Video Streaming Options
 * [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
+
+## General Information
+* [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
