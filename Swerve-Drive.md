@@ -10,4 +10,4 @@ Are we even using swerve this year? If so here are some links to get started. Th
 | Orientation independent driving | Mass and Time for building |
 | Less steering static friction | Cost |
 | Many drive modes | Complex math and engineering |
-| Can be modular | Driving straight |
+| Can be modular | Driving straight (Does game require this...? |
