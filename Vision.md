@@ -21,6 +21,7 @@ Last year, our lack of a reliable 2-cube autonomous led to our defeat in the fin
 ## Jetson Posts
 * [WPI Page for Offboard Vision Processing](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/687863-off-board-vision-processing-in-java)
 * [CheifDelphi post on setting up code on boot of Jetson](https://www.chiefdelphi.com/forums/showthread.php?p=1791463#post1791463)
+* [Building Vision Libraries on the Jetson](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/682949-vision-processing-on-an-arm-coprocessor)
 
 ## Video Streaming Options
 * [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
