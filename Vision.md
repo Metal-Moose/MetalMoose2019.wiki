@@ -26,6 +26,7 @@ Last year, our lack of a reliable 2-cube autonomous led to our defeat in the fin
 
 ## Cameras
 * [WPI on Axis Camera Setup](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/144985-configuring-an-axis-camera)
+* [WPI on Microsoft Lifecam Setup](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288981-using-the-microsoft-lifecam-hd-3000)
 
 ## Video Streaming Options
 * [CameraServer WPILibrary Info](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-cameraserver-on-the-roborio)
