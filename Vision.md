@@ -35,3 +35,4 @@ Last year, our lack of a reliable 2-cube autonomous led to our defeat in the fin
 ## General Information
 * [Wikipedia Page on Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
 * [WPI General Vision Techniques](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/682117-strategies-for-vision-programming)
+* [WPI PDF on Vision in 2016](https://cpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/1/35/files/2016/05/Vision-in-FIRST.pdf)
