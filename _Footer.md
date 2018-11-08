@@ -1,1 +1,0 @@
-Our goal is to give the driver the optimal experience. Not the operator. Definitely not the operator.
