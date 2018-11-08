@@ -9,6 +9,7 @@ Last year, our lack of a reliable 2-cube autonomous led to our defeat in the fin
 * [Cascade Classifiers](https://docs.opencv.org/3.4/dc/d88/tutorial_traincascade.html) - information on the classifiers for object identification... **this has not been figured out yet**
 * [Training a CascadeClassifier](https://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
 * [GUI for training CascadeClassifier](http://amin-ahmadi.com/cascade-trainer-gui)
+* [WPI GRIP pages](https://wpilib.screenstepslive.com/s/currentCS/m/vision/c/194953)
 
 ## NetworkTables
 * [NetworkTables](https://wpilib.screenstepslive.com/s/currentCS/m/75361/l/843361-what-is-networktables) - the WPI introduction to NetworkTables
